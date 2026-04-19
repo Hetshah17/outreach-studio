@@ -1,0 +1,13 @@
+
+# Install these packages using: pip install -r requirements.txt
+
+customtkinter>=5.2.0
+tkinterdnd2>=0.3.0
+pandas>=1.5.0
+openpyxl>=3.1.0
+schedule>=1.2.0
+# Background cron-like scheduling for recurring sends (runs while app is open)
+APScheduler>=3.11.0
+# pygame has no wheels for Python 3.13+; pygame-ce is API-compatible and provides them.
+pygame-ce>=2.5.0
+tkcalendar>=1.6.1

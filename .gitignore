@@ -1,0 +1,10 @@
+*.csv
+*.json
+
+# Local environment and caches (never push)
+env/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.db
